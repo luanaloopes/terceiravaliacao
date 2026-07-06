@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeTecnology - Cadastro Seguro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>SafeTecnology</h1>
+        <p>Crie sua conta com segurança</p>
+    </header>
+
+    <main>
+        <section class="container">
+            <form id="formCadastro" novalidate>
+                <h2>Cadastro</h2>
+                
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="exemplo@email.com" required>
+                    <p id="errorEmail" class="error-message"></p>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" placeholder="Digite sua senha" required>
+                    
+                    <div class="strength-meter">
+                        <div id="strengthBar" class="bar"></div>
+                    </div>
+                    <p id="strengthText" class="strength-text">Força da senha</p>
+                </div>
+
+                <div class="requirements">
+                    <p>A senha deve conter:</p>
+                    <ul>
+                        <li id="reqLength" class="invalid">Pelo menos 8 caracteres</li>
+                        <li id="reqCapital" class="invalid">Uma letra maiúscula</li>
+                        <li id="reqNumber" class="invalid">Um número</li>
+                        <li id="reqSpecial" class="invalid">Um caractere especial (@, $, !, %, *, ?, &)</li>
+                    </ul>
+                </div>
+
+                <button type="submit" id="btnSubmit" disabled>Criar Conta</button>
+                <p id="msgFinal" class="success-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Powered by veiga`s Students®</p>
+    </footer>
+</body>
+</html>
